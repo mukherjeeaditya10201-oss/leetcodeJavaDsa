@@ -8,7 +8,7 @@ class Solution {
              maxFreq=Math.max(maxFreq,freq[s.charAt(r)-'A']);//either A or B
              //shirnking
              //int remaining=(r-l+1)-(maxFreq);
-             while((r-l+1)-(maxFreq)>k){
+             if((r-l+1)-(maxFreq)>k){
                  freq[s.charAt(l)-'A']--;
                  l++;
              }
